@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="nine-map-title nine-map-desc" font-family="'Instrument Sans', Arial, sans-serif">
+<title id="nine-map-title">The nine pillars of Structural Marketing as one system</title>
+<desc id="nine-map-desc">COMPETE (pillar 0) is the field around the other eight pillars: WHY, WHO, WHAT, HOW MUCH, WHERE, WHEN, HOW and SO WHAT, arranged in a ring around one shared position. Every pillar is connected to every other. One highlighted path shows a decision moving from WHO to HOW MUCH to WHERE.</desc>
+<defs><marker id="nm-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6E1F24"/></marker></defs>
+<rect width="800" height="800" fill="#FBF8F4"/>
+<circle cx="400" cy="400" r="372" fill="#233E62" fill-opacity="0.07" stroke="#233E62" stroke-width="2"/>
+<circle cx="400" cy="400" r="318" fill="#FBF8F4" stroke="#233E62" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 6"/>
+<svg x="267.0" y="47.0" xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 48 48" aria-hidden="true" style="color:#233E62"><path d="M6 40 H42" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 40 L22 15 L33 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="22" cy="13" r="4.4" fill="currentColor"/><circle cx="38" cy="32" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+
+<text x="306" y="60" font-size="19" font-weight="600" letter-spacing="2" fill="#233E62">0 · COMPETE</text>
+<text x="306" y="79" font-size="14" fill="#5A4636">the field the other eight stand on</text>
+<line x1="400.0" y1="145.0" x2="580.3" y2="219.7" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="400.0" y1="145.0" x2="655.0" y2="400.0" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="400.0" y1="145.0" x2="580.3" y2="580.3" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="400.0" y1="145.0" x2="400.0" y2="655.0" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="400.0" y1="145.0" x2="219.7" y2="580.3" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="400.0" y1="145.0" x2="145.0" y2="400.0" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="400.0" y1="145.0" x2="219.7" y2="219.7" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="580.3" y1="219.7" x2="655.0" y2="400.0" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="580.3" y1="219.7" x2="580.3" y2="580.3" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="580.3" y1="219.7" x2="400.0" y2="655.0" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="580.3" y1="219.7" x2="219.7" y2="580.3" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="580.3" y1="219.7" x2="145.0" y2="400.0" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="580.3" y1="219.7" x2="219.7" y2="219.7" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="655.0" y1="400.0" x2="580.3" y2="580.3" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="655.0" y1="400.0" x2="400.0" y2="655.0" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="655.0" y1="400.0" x2="219.7" y2="580.3" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="655.0" y1="400.0" x2="145.0" y2="400.0" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="655.0" y1="400.0" x2="219.7" y2="219.7" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="580.3" y1="580.3" x2="400.0" y2="655.0" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="580.3" y1="580.3" x2="219.7" y2="580.3" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="580.3" y1="580.3" x2="145.0" y2="400.0" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="580.3" y1="580.3" x2="219.7" y2="219.7" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="400.0" y1="655.0" x2="219.7" y2="580.3" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="400.0" y1="655.0" x2="145.0" y2="400.0" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="400.0" y1="655.0" x2="219.7" y2="219.7" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="219.7" y1="580.3" x2="145.0" y2="400.0" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="219.7" y1="580.3" x2="219.7" y2="219.7" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="145.0" y1="400.0" x2="219.7" y2="219.7" stroke="#A39382" stroke-opacity="0.45" stroke-width="1"/>
+<line x1="580.3" y1="267.7" x2="580.3" y2="528.3" stroke="#6E1F24" stroke-width="3.5" marker-end="url(#nm-arrow)"/>
+<line x1="536.0" y1="598.7" x2="448.0" y2="635.1" stroke="#6E1F24" stroke-width="3.5" marker-end="url(#nm-arrow)"/>
+<circle cx="400" cy="400" r="70" fill="#FFFDFA" stroke="#3B2A33" stroke-width="2"/>
+<text x="400" y="394" text-anchor="middle" font-size="19" font-weight="600" fill="#3B2A33">one</text>
+<text x="400" y="418" text-anchor="middle" font-size="19" font-weight="600" fill="#3B2A33">position</text>
+<circle cx="400.0" cy="145.0" r="44" fill="#FFFDFA" stroke="#6E5385" stroke-width="3"/>
+<svg x="377.0" y="122.0" xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 48 48" aria-hidden="true" style="color:#6E5385"><path d="M24 42 V27 L14 13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 27 L32 19" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M31 13 L38 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="14" cy="12" r="4.2" fill="currentColor"/></svg>
+
+<text x="400.0" y="213.0" text-anchor="middle" font-size="17" font-weight="600" letter-spacing="1.5" fill="#6E5385">1 · WHY</text>
+<circle cx="580.3" cy="219.7" r="44" fill="#FFFDFA" stroke="#905769" stroke-width="3"/>
+<svg x="557.3" y="196.7" xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 48 48" aria-hidden="true" style="color:#905769"><circle cx="12" cy="14" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="36" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="34" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="38" cy="36" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="40" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="22" r="5.2" fill="currentColor"/><circle cx="24" cy="22" r="9.5" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+
+<text x="580.3" y="163.7" text-anchor="middle" font-size="17" font-weight="600" letter-spacing="1.5" fill="#905769">2 · WHO</text>
+<circle cx="655.0" cy="400.0" r="44" fill="#FFFDFA" stroke="#9E834F" stroke-width="3"/>
+<svg x="632.0" y="377.0" xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 48 48" aria-hidden="true" style="color:#9E834F"><path d="M24 7 L39 24 L24 41 L9 24 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="24" r="4.2" fill="currentColor"/><path d="M24 13 V17" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+<text x="655.0" y="468.0" text-anchor="middle" font-size="17" font-weight="600" letter-spacing="1.5" fill="#9E834F">3 · WHAT</text>
+<circle cx="580.3" cy="580.3" r="44" fill="#FFFDFA" stroke="#40511D" stroke-width="3"/>
+<svg x="557.3" y="557.3" xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 48 48" aria-hidden="true" style="color:#40511D"><path d="M24 40 V16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 40 H31" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 21 L39 13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="26" r="4.2" fill="currentColor"/><circle cx="39" cy="18" r="3.2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+
+<text x="580.3" y="648.3" text-anchor="middle" font-size="17" font-weight="600" letter-spacing="1.5" fill="#40511D">4 · HOW MUCH</text>
+<circle cx="400.0" cy="655.0" r="44" fill="#FFFDFA" stroke="#548BBD" stroke-width="3"/>
+<svg x="377.0" y="632.0" xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 48 48" aria-hidden="true" style="color:#548BBD"><path d="M10 39 C10 29 24 33 24 24 C24 15 38 19 38 9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="39" r="4.2" fill="currentColor"/><circle cx="24" cy="24" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="38" cy="9" r="4.2" fill="currentColor"/></svg>
+
+<text x="400.0" y="723.0" text-anchor="middle" font-size="17" font-weight="600" letter-spacing="1.5" fill="#548BBD">5 · WHERE</text>
+<circle cx="219.7" cy="580.3" r="44" fill="#FFFDFA" stroke="#437348" stroke-width="3"/>
+<svg x="196.7" y="557.3" xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 48 48" aria-hidden="true" style="color:#437348"><path d="M33.5 10.8 A16 16 0 1 0 40 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M24 24 V15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24 L30 28" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="38.2" cy="16.5" r="4.2" fill="currentColor"/></svg>
+
+<text x="219.7" y="648.3" text-anchor="middle" font-size="17" font-weight="600" letter-spacing="1.5" fill="#437348">6 · WHEN</text>
+<circle cx="145.0" cy="400.0" r="44" fill="#FFFDFA" stroke="#89768A" stroke-width="3"/>
+<svg x="122.0" y="377.0" xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 48 48" aria-hidden="true" style="color:#89768A"><rect x="6" y="13" width="36" height="22" rx="6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M14 24 H34" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="14" cy="24" r="3.4" fill="currentColor"/><circle cx="24" cy="24" r="3.4" fill="currentColor"/><circle cx="34" cy="24" r="4.2" fill="currentColor"/></svg>
+
+<text x="145.0" y="468.0" text-anchor="middle" font-size="17" font-weight="600" letter-spacing="1.5" fill="#89768A">7 · HOW</text>
+<circle cx="219.7" cy="219.7" r="44" fill="#FFFDFA" stroke="#778C78" stroke-width="3"/>
+<svg x="196.7" y="196.7" xmlns="http://www.w3.org/2000/svg" width="46" height="46" viewBox="0 0 48 48" aria-hidden="true" style="color:#778C78"><path d="M8 30 L14 30 L18 20 L23 36 L27 26 L31 30 H35" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M35 30 A9 9 0 1 0 26 21" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M26 15 V21 H32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="30" r="3.6" fill="currentColor"/></svg>
+
+<text x="219.7" y="163.7" text-anchor="middle" font-size="17" font-weight="600" letter-spacing="1.5" fill="#778C78">8 · SO WHAT</text>
+<text x="776" y="776" text-anchor="end" font-size="13" fill="#6E1F24">highlighted: WHO → HOW MUCH → WHERE</text>
+<text x="24" y="776" font-size="13" fill="#7A6450">Structural Marketing · Amrutha Reddy Konala</text>
+</svg>
